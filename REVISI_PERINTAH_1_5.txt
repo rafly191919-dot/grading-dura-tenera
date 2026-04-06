@@ -1,0 +1,33 @@
+Perintah 1 (revisi)
+- Halaman awal diubah menjadi satu halaman login sederhana.
+- Narasi/panel informasi dihapus dari halaman login.
+- Login memakai Firebase Authentication.
+- User memilih akses Staff atau Grading, email diisi otomatis sesuai akun Firebase.
+- User hanya memasukkan password.
+
+Perintah 2 (revisi)
+- Ditambahkan fitur hapus pada Spreadsheet Grading dan Spreadsheet Tenera Dura.
+- Setiap baris memiliki kolom Aksi dengan tombol Hapus.
+- Hapus memakai konfirmasi terlebih dahulu.
+- Setelah hapus, data pada localStorage ikut diperbarui dan semua ringkasan ikut refresh.
+
+Perintah 3 (revisi)
+- Fitur WhatsApp pada Rekap Tenera Dura diperbarui.
+- Tombol diubah menjadi Kirim Ringkasan dan Kirim Detail.
+- Ditambahkan modal opsi WA untuk memilih rentang tanggal, supplier, dan format rekap.
+- Format rekap bisa keseluruhan atau per sopir.
+- Pesan WA dibentuk lebih rapi dan dibuka lewat wa.me.
+
+Perintah 4 (revisi)
+- Summary cards hanya tampil di Dashboard.
+- Saat pindah ke menu lain, summary cards otomatis disembunyikan.
+
+Perintah 5 (revisi)
+- Login tetap memakai Firebase Authentication.
+- User tidak perlu mengetik email manual.
+- Pilihan role Staff/Grading pada halaman login akan mengisi email Firebase otomatis:
+  - staff@dura.local
+  - grading@dura.local
+- Setelah login, menu dan fitur disesuaikan dengan role:
+  - Staff: akses penuh ke menu staff-only.
+  - Grading: akses terbatas sesuai kebutuhan operasional.
